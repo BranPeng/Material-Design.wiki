@@ -37,3 +37,7 @@ Welcome to the Material-Design wiki!
 [paper-switch](https://github.com/Ramotion/paper-switch)
 
 [MaterialCardView](https://github.com/cemolcay/MaterialCardView)
+
+[Material-Controls-For-iOS](https://github.com/fpt-software/Material-Controls-For-iOS)
+
+[KYPingTransition](https://github.com/KittenYang/KYPingTransition)
