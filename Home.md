@@ -41,3 +41,7 @@ Welcome to the Material-Design wiki!
 [Material-Controls-For-iOS](https://github.com/fpt-software/Material-Controls-For-iOS)
 
 [KYPingTransition](https://github.com/KittenYang/KYPingTransition)
+
+[iOS Material Design库](http://code.cocoachina.com/view/126073)
+
+[iOS模仿安卓Material Design的涟漪动画按钮](https://www.jianshu.com/p/ecd396a9575c)
